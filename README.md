@@ -53,7 +53,7 @@ pip install -Ur requirements.txt
 python model_egit.py
 ```
 
-[![model_egit](https://github.com/keyiflerolsun/NLP_Yenir_Mi/blob/main/.github/Resimler/model_egit.png?raw=true)](#)
+[![model_egit](https://github.com/keyiflerolsun/NLP_Yenir_Mi/blob/master/.github/Resimler/model_egit.png?raw=true)](#)
 
 #### Akış Şeması
 
@@ -93,7 +93,7 @@ python model_egit.py
 python model_kullan.py
 ```
 
-[![model_kullan](https://github.com/keyiflerolsun/NLP_Yenir_Mi/blob/main/.github/Resimler/model_kullan.png?raw=true)](#)
+[![model_kullan](https://github.com/keyiflerolsun/NLP_Yenir_Mi/blob/master/.github/Resimler/model_kullan.png?raw=true)](#)
 
 ## Öneriler ve Tavsiyeler
 
